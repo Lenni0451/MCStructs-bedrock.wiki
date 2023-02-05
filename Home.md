@@ -1,0 +1,5 @@
+Welcome to the MCStructs-bedrock wiki!\
+You can find basic information about all parts of the project here and how to use them.\
+The code snipets you find on the wiki pages for each module are not complete, but should give you a good idea of how to use the module.
+
+If you still have any questions, feel free to create an issue [here](https://github.com/Lenni0451/MCStructs-bedrock/issues). But please check if your question has already been asked before creating a new issue.
